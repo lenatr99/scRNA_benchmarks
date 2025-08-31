@@ -1,0 +1,47 @@
+=== Finding Best 1-to-1 Orthologs for zebrafish Genes ===
+
+Loading ortholog data...
+Loaded 20941 zebrafish genes
+Loaded 16199 human genes
+Loaded 47374 ortholog pairs
+
+Starting with 20941 zebrafish genes with human orthologs
+  11942 already have unique orthologs
+  8999 have multiple orthologs
+
+=== APPLYING ORTHOLOG SELECTION STRATEGIES ===
+Strategy 1: 11942 genes with unique orthologs
+Strategy 2: Finding reciprocal best hits...
+Strategy 2: Found 840 reciprocal best hits
+Strategy 3: Selecting most specific human orthologs...
+Strategy 3: Assigned 8999 genes based on human specificity
+
+Combining strategies with priority order...
+  Strategy 1 (unique): Added 11942 new assignments
+  Strategy 2 (reciprocal): Added 840 new assignments
+  Strategy 3 (specificity): Added 8159 new assignments
+
+=== RESULTS SUMMARY ===
+Successfully assigned best orthologs for 20941 zebrafish genes
+Coverage: 100.0% of genes with orthologs
+
+=== HIGH CONFIDENCE FILTERING (>0.7) ===
+High confidence orthologs (>0.7): 17987 genes
+High confidence coverage: 85.9% of genes with orthologs
+
+=== CONFIDENCE ANALYSIS ===
+
+Confidence distribution:
+  Low (0.0-0.5): 1407 genes (6.7%)
+  Medium (0.5-0.7): 1547 genes (7.4%)
+  Good (0.7-0.8): 3251 genes (15.5%)
+  High (0.8-0.9): 1954 genes (9.3%)
+  Very High (0.9-1.0): 12782 genes (61.0%)
+
+Overall statistics:
+  Mean confidence: 0.865
+  Median confidence: 1.000
+  High confidence (>0.8): 14736 genes
+
+High confidence results (>0.7) saved to: ../results/orthologs/02_orthologs_zebrafish_human_best_orthologs_1to1.csv
+Percentage of genes with orthologs: 69.0%

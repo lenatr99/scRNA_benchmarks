@@ -1,0 +1,47 @@
+=== Finding Best 1-to-1 Orthologs for D. discoideum Genes ===
+
+Loading ortholog data...
+Loaded 5576 D. discoideum genes
+Loaded 7501 human genes
+Loaded 25001 ortholog pairs
+
+Starting with 5576 D. discoideum genes with human orthologs
+  2361 already have unique orthologs
+  3215 have multiple orthologs
+
+=== APPLYING ORTHOLOG SELECTION STRATEGIES ===
+Strategy 1: 2361 genes with unique orthologs
+Strategy 2: Finding reciprocal best hits...
+Strategy 2: Found 723 reciprocal best hits
+Strategy 3: Selecting most specific human orthologs...
+Strategy 3: Assigned 3215 genes based on human specificity
+
+Combining strategies with priority order...
+  Strategy 1 (unique): Added 2361 new assignments
+  Strategy 2 (reciprocal): Added 723 new assignments
+  Strategy 3 (specificity): Added 2492 new assignments
+
+=== RESULTS SUMMARY ===
+Successfully assigned best orthologs for 5576 D. discoideum genes
+Coverage: 100.0% of genes with orthologs
+
+=== HIGH CONFIDENCE FILTERING (>0.7) ===
+High confidence orthologs (>0.7): 4420 genes
+High confidence coverage: 79.3% of genes with orthologs
+
+=== CONFIDENCE ANALYSIS ===
+
+Confidence distribution:
+  Low (0.0-0.5): 459 genes (8.2%)
+  Medium (0.5-0.7): 697 genes (12.5%)
+  Good (0.7-0.8): 692 genes (12.4%)
+  High (0.8-0.9): 644 genes (11.5%)
+  Very High (0.9-1.0): 3084 genes (55.3%)
+
+Overall statistics:
+  Mean confidence: 0.840
+  Median confidence: 0.950
+  High confidence (>0.8): 3728 genes
+
+High confidence results (>0.7) saved to: ../results/orthologs/02_orthologs_dicty_human_best_orthologs_1to1.csv
+Percentage of genes with orthologs: 33.3%

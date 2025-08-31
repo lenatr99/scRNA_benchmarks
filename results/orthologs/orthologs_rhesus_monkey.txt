@@ -1,0 +1,47 @@
+=== Finding Best 1-to-1 Orthologs for rhesus_monkey Genes ===
+
+Loading ortholog data...
+Loaded 19478 rhesus_monkey genes
+Loaded 18979 human genes
+Loaded 50534 ortholog pairs
+
+Starting with 19478 rhesus_monkey genes with human orthologs
+  10980 already have unique orthologs
+  8498 have multiple orthologs
+
+=== APPLYING ORTHOLOG SELECTION STRATEGIES ===
+Strategy 1: 10980 genes with unique orthologs
+Strategy 2: Finding reciprocal best hits...
+Strategy 2: Found 569 reciprocal best hits
+Strategy 3: Selecting most specific human orthologs...
+Strategy 3: Assigned 8498 genes based on human specificity
+
+Combining strategies with priority order...
+  Strategy 1 (unique): Added 10980 new assignments
+  Strategy 2 (reciprocal): Added 569 new assignments
+  Strategy 3 (specificity): Added 7929 new assignments
+
+=== RESULTS SUMMARY ===
+Successfully assigned best orthologs for 19478 rhesus_monkey genes
+Coverage: 100.0% of genes with orthologs
+
+=== HIGH CONFIDENCE FILTERING (>0.7) ===
+High confidence orthologs (>0.7): 17914 genes
+High confidence coverage: 92.0% of genes with orthologs
+
+=== CONFIDENCE ANALYSIS ===
+
+Confidence distribution:
+  Low (0.0-0.5): 753 genes (3.9%)
+  Medium (0.5-0.7): 811 genes (4.2%)
+  Good (0.7-0.8): 2585 genes (13.3%)
+  High (0.8-0.9): 3780 genes (19.4%)
+  Very High (0.9-1.0): 11549 genes (59.3%)
+
+Overall statistics:
+  Mean confidence: 0.891
+  Median confidence: 1.000
+  High confidence (>0.8): 15329 genes
+
+High confidence results (>0.7) saved to: ../results/orthologs/02_orthologs_rhesus_monkey_human_best_orthologs_1to1.csv
+Percentage of genes with orthologs: 83.4%

@@ -1,0 +1,52 @@
+{
+    "X_uce": {
+        "NMI_cluster/label": 0.7499481576526065,
+        "ARI_cluster/label": 0.8746791931922181,
+        "ASW_label": 0.5482901111245155,
+        "ASW_label/batch": 0.9630976908918398,
+        "graph_conn": 0.9944255604502608,
+        "avg_bio": 0.7243058206564467,
+        "avg_batch": 0.9787616256710503,
+        "overall_score": 0.8260881426622881
+    },
+    "X_pca": {
+        "NMI_cluster/label": 0.3421007875518414,
+        "ARI_cluster/label": 0.13954386266842123,
+        "ASW_label": 0.5654748529195786,
+        "ASW_label/batch": 0.8021955119598734,
+        "graph_conn": 0.9989221234168688,
+        "avg_bio": 0.34903983437994707,
+        "avg_batch": 0.9005588176883711,
+        "overall_score": 0.5696474277033167
+    },
+    "X_scVI": {
+        "NMI_cluster/label": 0.43753591096209965,
+        "ARI_cluster/label": 0.24870214359645507,
+        "ASW_label": 0.6270044595003128,
+        "ASW_label/batch": 0.9357676293180909,
+        "graph_conn": 0.9991915925626516,
+        "avg_bio": 0.43774750468628915,
+        "avg_batch": 0.9674796109403712,
+        "overall_score": 0.649640347187922
+    },
+    "X_geneformer_orto": {
+        "NMI_cluster/label": 0.4943183865306191,
+        "ARI_cluster/label": 0.3429557467409019,
+        "ASW_label": 0.5394386649131775,
+        "ASW_label/batch": 0.9479160844249495,
+        "graph_conn": 0.9985771711792986,
+        "avg_bio": 0.45890426606156615,
+        "avg_batch": 0.973246627802124,
+        "overall_score": 0.6646412107577893
+    },
+    "X_scGPT_orto": {
+        "NMI_cluster/label": 0.41150342828647607,
+        "ARI_cluster/label": 0.37843261128914313,
+        "ASW_label": 0.5448043905198574,
+        "ASW_label/batch": 0.9286857633187702,
+        "graph_conn": 0.9960764657754658,
+        "avg_bio": 0.4449134766984922,
+        "avg_batch": 0.9623811145471179,
+        "overall_score": 0.6519005318379425
+    }
+}

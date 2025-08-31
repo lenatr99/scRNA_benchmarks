@@ -1,0 +1,106 @@
+{
+    "S_phase": {
+        "X_uce": {
+            "NMI_cluster/label": 0.11156509485419688,
+            "ARI_cluster/label": 0.029415703339204787,
+            "ASW_label": 0.501070965314284,
+            "ASW_label/batch": 0.9425765788132681,
+            "graph_conn": 0.9772562241749526,
+            "avg_bio": 0.2140172545025619,
+            "avg_batch": 0.9599164014941104,
+            "overall_score": 0.5123769132991813
+        },
+        "X_pca": {
+            "NMI_cluster/label": 0.08005599396683037,
+            "ARI_cluster/label": 0.019855706745375838,
+            "ASW_label": 0.6120609417557716,
+            "ASW_label/batch": 0.8594830906952824,
+            "graph_conn": 0.9796161291005954,
+            "avg_bio": 0.2373242141559926,
+            "avg_batch": 0.9195496098979389,
+            "overall_score": 0.5102143724527711
+        },
+        "X_scVI": {
+            "NMI_cluster/label": 0.14372582282523572,
+            "ARI_cluster/label": 0.05165898284649217,
+            "ASW_label": 0.5089608067646623,
+            "ASW_label/batch": 0.919468734845911,
+            "graph_conn": 0.9968462844046958,
+            "avg_bio": 0.23478187081213006,
+            "avg_batch": 0.9581575096253034,
+            "overall_score": 0.5241321263373995
+        },
+        "X_geneformer_orto": {
+            "NMI_cluster/label": 0.14520368581177306,
+            "ARI_cluster/label": 0.039061230639108865,
+            "ASW_label": 0.5119276400655508,
+            "ASW_label/batch": 0.9171229499625102,
+            "graph_conn": 0.9916899855593906,
+            "avg_bio": 0.23206418550547758,
+            "avg_batch": 0.9544064677609504,
+            "overall_score": 0.5210010984076667
+        },
+        "X_scGPT_orto": {
+            "NMI_cluster/label": 0.11765553093283405,
+            "ARI_cluster/label": 0.03130146141091567,
+            "ASW_label": 0.5011259326711297,
+            "ASW_label/batch": 0.9123050743511794,
+            "graph_conn": 0.9773483052062601,
+            "avg_bio": 0.21669430833829315,
+            "avg_batch": 0.9448266897787198,
+            "overall_score": 0.5079472609144638
+        }
+    },
+    "M_phase": {
+        "X_uce": {
+            "NMI_cluster/label": 0.11408864423235215,
+            "ARI_cluster/label": 0.028105725583418933,
+            "ASW_label": 0.4964000799227506,
+            "ASW_label/batch": 0.945265892002048,
+            "graph_conn": 0.9753638911677092,
+            "avg_bio": 0.2128648165795072,
+            "avg_batch": 0.9603148915848786,
+            "overall_score": 0.5118448465816557
+        },
+        "X_pca": {
+            "NMI_cluster/label": 0.08761768118653275,
+            "ARI_cluster/label": 0.01903073097811907,
+            "ASW_label": 0.6211619898676872,
+            "ASW_label/batch": 0.8667364800919128,
+            "graph_conn": 0.9651552939481188,
+            "avg_bio": 0.242603467344113,
+            "avg_batch": 0.9159458870200159,
+            "overall_score": 0.5119404352144742
+        },
+        "X_scVI": {
+            "NMI_cluster/label": 0.15087292324975954,
+            "ARI_cluster/label": 0.05392884336526313,
+            "ASW_label": 0.5103316307067871,
+            "ASW_label/batch": 0.9273809840078553,
+            "graph_conn": 0.9955803942234756,
+            "avg_bio": 0.23837779910726994,
+            "avg_batch": 0.9614806891156654,
+            "overall_score": 0.5276189551106282
+        },
+        "X_geneformer_orto": {
+            "NMI_cluster/label": 0.14957743038971455,
+            "ARI_cluster/label": 0.03759931991088992,
+            "ASW_label": 0.5074136895127594,
+            "ASW_label/batch": 0.9202119819271024,
+            "graph_conn": 0.9915003759343084,
+            "avg_bio": 0.23153014660445462,
+            "avg_batch": 0.9558561789307054,
+            "overall_score": 0.521260559534955
+        },
+        "X_scGPT_orto": {
+            "NMI_cluster/label": 0.1267666337135942,
+            "ARI_cluster/label": 0.03197800318821939,
+            "ASW_label": 0.49627220584079623,
+            "ASW_label/batch": 0.9167718850276111,
+            "graph_conn": 0.967328269274832,
+            "avg_bio": 0.21833894758086994,
+            "avg_batch": 0.9420500771512215,
+            "overall_score": 0.5078233994090106
+        }
+    }
+}

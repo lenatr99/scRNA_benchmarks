@@ -1,0 +1,9 @@
+models/
+data/AX4_ids.h5ad
+data/AX4_copy.h5ad
+data/AX4.h5ad
+data/odb12v1_gene_xrefs.tab.gz
+data/geneformer/
+data/UCE/
+*.pyc
+# report/

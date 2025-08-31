@@ -1,0 +1,47 @@
+=== Finding Best 1-to-1 Orthologs for mouse Genes ===
+
+Loading ortholog data...
+Loaded 19584 mouse genes
+Loaded 17997 human genes
+Loaded 54639 ortholog pairs
+
+Starting with 19584 mouse genes with human orthologs
+  11058 already have unique orthologs
+  8526 have multiple orthologs
+
+=== APPLYING ORTHOLOG SELECTION STRATEGIES ===
+Strategy 1: 11058 genes with unique orthologs
+Strategy 2: Finding reciprocal best hits...
+Strategy 2: Found 639 reciprocal best hits
+Strategy 3: Selecting most specific human orthologs...
+Strategy 3: Assigned 8526 genes based on human specificity
+
+Combining strategies with priority order...
+  Strategy 1 (unique): Added 11058 new assignments
+  Strategy 2 (reciprocal): Added 639 new assignments
+  Strategy 3 (specificity): Added 7887 new assignments
+
+=== RESULTS SUMMARY ===
+Successfully assigned best orthologs for 19584 mouse genes
+Coverage: 100.0% of genes with orthologs
+
+=== HIGH CONFIDENCE FILTERING (>0.7) ===
+High confidence orthologs (>0.7): 17574 genes
+High confidence coverage: 89.7% of genes with orthologs
+
+=== CONFIDENCE ANALYSIS ===
+
+Confidence distribution:
+  Low (0.0-0.5): 1258 genes (6.4%)
+  Medium (0.5-0.7): 752 genes (3.8%)
+  Good (0.7-0.8): 2439 genes (12.5%)
+  High (0.8-0.9): 3438 genes (17.6%)
+  Very High (0.9-1.0): 11697 genes (59.7%)
+
+Overall statistics:
+  Mean confidence: 0.876
+  Median confidence: 1.000
+  High confidence (>0.8): 15135 genes
+
+High confidence results (>0.7) saved to: ../results/orthologs/02_orthologs_mouse_human_best_orthologs_1to1.csv
+Percentage of genes with orthologs: 76.2%

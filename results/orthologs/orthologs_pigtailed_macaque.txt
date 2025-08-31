@@ -1,0 +1,47 @@
+=== Finding Best 1-to-1 Orthologs for pigtailed_macaque Genes ===
+
+Loading ortholog data...
+Loaded 18106 pigtailed_macaque genes
+Loaded 18703 human genes
+Loaded 45096 ortholog pairs
+
+Starting with 18106 pigtailed_macaque genes with human orthologs
+  10418 already have unique orthologs
+  7688 have multiple orthologs
+
+=== APPLYING ORTHOLOG SELECTION STRATEGIES ===
+Strategy 1: 10418 genes with unique orthologs
+Strategy 2: Finding reciprocal best hits...
+Strategy 2: Found 723 reciprocal best hits
+Strategy 3: Selecting most specific human orthologs...
+Strategy 3: Assigned 7688 genes based on human specificity
+
+Combining strategies with priority order...
+  Strategy 1 (unique): Added 10418 new assignments
+  Strategy 2 (reciprocal): Added 723 new assignments
+  Strategy 3 (specificity): Added 6965 new assignments
+
+=== RESULTS SUMMARY ===
+Successfully assigned best orthologs for 18106 pigtailed_macaque genes
+Coverage: 100.0% of genes with orthologs
+
+=== HIGH CONFIDENCE FILTERING (>0.7) ===
+High confidence orthologs (>0.7): 17101 genes
+High confidence coverage: 94.4% of genes with orthologs
+
+=== CONFIDENCE ANALYSIS ===
+
+Confidence distribution:
+  Low (0.0-0.5): 416 genes (2.3%)
+  Medium (0.5-0.7): 589 genes (3.3%)
+  Good (0.7-0.8): 2140 genes (11.8%)
+  High (0.8-0.9): 3820 genes (21.1%)
+  Very High (0.9-1.0): 11141 genes (61.5%)
+
+Overall statistics:
+  Mean confidence: 0.905
+  Median confidence: 1.000
+  High confidence (>0.8): 14961 genes
+
+High confidence results (>0.7) saved to: ../results/orthologs/02_orthologs_pigtailed_macaque_human_best_orthologs_1to1.csv
+Percentage of genes with orthologs: 79.3%
